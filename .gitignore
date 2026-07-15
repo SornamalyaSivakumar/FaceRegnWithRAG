@@ -1,0 +1,17 @@
+backend-node/node_modules/
+OllamaSetup.exe
+amd-software-adrenalin-edition-25.9.1-minimalsetup-250901_web.exe
+# Environment variables
+.env
+*.env
+
+# Google service account
+service_account.json
+backend-python/service_account.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
